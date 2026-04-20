@@ -1,0 +1,36 @@
+name: fluxsus
+description: "Aplicativo de suporte clínico para otimização de recursos no SUS"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Banco de dados local super rápido (ideal para rodar offline no ambulatório)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Para os gráficos do gestor
+  fl_chart: ^0.65.0
+
+  # Material Design 3
+  material_design_icons_flutter: ^7.0.7296
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Análise de código
+  flutter_lints: ^4.0.0
+  
+  # Gerador de código para Hive
+  hive_generator: ^2.0.0
+  build_runner: ^2.4.6
+
+flutter:
+  uses-material-design: true
